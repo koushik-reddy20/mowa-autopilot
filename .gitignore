@@ -1,0 +1,6 @@
+android/out/
+android/*.keystore
+android/*.apk
+android/*.idsig
+reels/*/work/
+__pycache__/

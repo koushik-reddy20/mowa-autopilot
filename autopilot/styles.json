@@ -1,0 +1,48 @@
+{
+  "when_she": {
+    "about": "Trending 'When she:-' couple format. Black hook screen, then soft romantic shots with a white flash on each cut and a slow push-in.",
+    "intro_black": 2.5,
+    "hook_on": "intro",
+    "flash": 0.22,
+    "zoom": 0.08,
+    "font": "PlayfairDisplay-Italic-VariableFont_wght.ttf",
+    "font_size": 76,
+    "grade": "warm",
+    "vignette": true
+  },
+  "cinematic_slow": {
+    "about": "Moody cinematic look like the page's 191K winner. Few long shots, slow push-in, hook text over the first shot.",
+    "intro_black": 0,
+    "hook_on": "first_shot",
+    "hook_seconds": 3.2,
+    "flash": 0,
+    "zoom": 0.06,
+    "font": "PlayfairDisplay-VariableFont_wght.ttf",
+    "font_size": 62,
+    "grade": "moody",
+    "vignette": true
+  },
+  "beat_montage": {
+    "about": "Fast beat-cut montage for mass / high-energy songs. Hard cuts every 1-2 beats, punchy zoom, bold condensed hook.",
+    "intro_black": 0,
+    "hook_on": "first_shot",
+    "hook_seconds": 2.2,
+    "flash": 0,
+    "zoom": 0.12,
+    "font": "BebasNeue-Regular.ttf",
+    "font_size": 110,
+    "grade": "clarity",
+    "vignette": false
+  },
+  "pov_text": {
+    "about": "POV / relatable text story. Each shot carries its own short line (plan.lines), centred serif text.",
+    "intro_black": 0,
+    "hook_on": "per_shot",
+    "flash": 0.15,
+    "zoom": 0.05,
+    "font": "PlayfairDisplay-VariableFont_wght.ttf",
+    "font_size": 64,
+    "grade": "cool",
+    "vignette": true
+  }
+}
