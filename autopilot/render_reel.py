@@ -8,9 +8,9 @@ Cuts are timed to the song's BPM so they land on the beat once the song is added
 Usage:
   python autopilot/render_reel.py reels/2026-12-12/plan.json [--media-dir DIR]
 
-Visual sources, tried in this order per shot:
+Visual sources, tried in this order per shot (AI first, then stock):
   1. AI image   (REPLICATE_API_TOKEN -> FLUX schnell, or OPENAI_API_KEY)
-  2. Stock video (PEXELS_API_KEY, free)
+  2. Stock video (PIXABAY_API_KEY free, or PEXELS_API_KEY)
   3. Local files (--media-dir), mainly for testing on the laptop
 """
 import argparse, json, os, random, re, shutil, subprocess, sys, time
@@ -119,6 +119,29 @@ def pexels_video(query, min_dur, dest, used):
     return download(files[0]["link"], dest.with_suffix(".mp4"))
 
 
+def pixabay_video(query, min_dur, dest, used):
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key:
+        return None
+    q = urllib.parse.urlencode({"key": key, "q": query[:100], "per_page": 30, "safesearch": "true"})
+    res = json.loads(http_get(f"https://pixabay.com/api/videos/?{q}"))
+    hits = [h for h in res.get("hits", []) if h.get("duration", 0) >= min_dur and h["id"] not in used]
+    if not hits:
+        return None
+    # prefer vertical clips, then the rest (landscape gets centre-cropped to 9:16)
+    hits.sort(key=lambda h: 0 if h["videos"]["large"].get("height", 0) > h["videos"]["large"].get("width", 1) else 1)
+    h = random.choice(hits[:6])
+    v = next((h["videos"][k] for k in ("large", "medium") if h["videos"].get(k, {}).get("url")), None)
+    if not v:
+        return None
+    used.add(h["id"])
+    return download(v["url"], dest.with_suffix(".mp4"))
+
+
+def stock_video(query, min_dur, dest, used):
+    return pixabay_video(query, min_dur, dest, used) or pexels_video(query, min_dur, dest, used)
+
+
 def local_media(media_dir, used):
     pool = [p for p in Path(media_dir).iterdir()
             if p.suffix.lower() in VIDEO_EXT | IMAGE_EXT and p not in used]
@@ -137,7 +160,7 @@ def get_media(shot, i, dur, work, media_dir, used_pexels, used_local):
             if src == "ai" and shot.get("prompt"):
                 p = ai_image(shot["prompt"], dest)
             elif src == "stock" and shot.get("query"):
-                p = pexels_video(shot["query"], dur, dest, used_pexels)
+                p = stock_video(shot["query"], dur, dest, used_pexels)
             elif src == "local" and media_dir:
                 p = local_media(media_dir, used_local)
             else:

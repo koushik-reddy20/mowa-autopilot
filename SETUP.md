@@ -22,14 +22,14 @@
 1. **GitHub:** create a free account and a **public** repo named `mowa-autopilot`,
    then push this folder to it. (Public, so the phone can read the reels without a password.
    No keys are stored in the repo.)
-2. **Free stock video key:** sign up at pexels.com/api (free) and copy the API key.
+2. **Free stock video key:** sign up at pixabay.com, then copy your key from pixabay.com/api/docs (free). (Pexels has paused new keys.)
 3. **AI images (optional, better look):** a Replicate account + API token (FLUX schnell,
    very cheap per image) or an OpenAI API key.
 4. **Cloud task:** in Claude, create a scheduled cloud task on the repo:
    - schedule: every day 06:30 IST (01:00 UTC)
    - prompt: `Follow ROUTINE.md and make today's reel.`
-   - environment variables: `PEXELS_API_KEY`, and `REPLICATE_API_TOKEN` or `OPENAI_API_KEY`
-   - network access: allow api.pexels.com, *.pexels.com, api.replicate.com,
+   - environment variables: `PIXABAY_API_KEY`, and `REPLICATE_API_TOKEN` or `OPENAI_API_KEY`
+   - network access: allow pixabay.com, cdn.pixabay.com, api.openai.com, api.replicate.com,
      replicate.delivery (or "full" access) so it can download media and search the web
    - setup script: `bash setup.sh` (installs ffmpeg)
    - allow it to push to `main`
