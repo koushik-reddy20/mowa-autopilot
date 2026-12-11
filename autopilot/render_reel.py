@@ -89,7 +89,8 @@ def ai_image(prompt, dest):
     if key:
         import base64
         model = os.environ.get("OPENAI_IMAGE_MODEL", "gpt-image-1")
-        body = json.dumps({"model": model, "prompt": full, "size": "1024x1536", "n": 1}).encode()
+        body = json.dumps({"model": model, "prompt": full, "size": "1024x1536", "n": 1,
+                           "quality": os.environ.get("OPENAI_IMAGE_QUALITY", "medium")}).encode()
         req = urllib.request.Request("https://api.openai.com/v1/images/generations", data=body,
                                      headers={**UA, "Authorization": f"Bearer {key}",
                                               "Content-Type": "application/json"})
