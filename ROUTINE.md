@@ -38,6 +38,18 @@ reels editing trend this week"). Map what you find to one style in
 - `pov_text`: relatable POV text stories (needs `lines`, one per shot).
 You may tune a style in `style_overrides` (e.g. `{"flash": 0.3, "zoom": 0.1}`).
 
+**Pinterest = the look, not the footage.** Search Pinterest for the mood of
+today's song (e.g. "telugu love aesthetic", "rainy night aesthetic", "south
+indian couple aesthetic", "<movie> aesthetic") and read what the top pins have in
+common: scenes, colours, light, framing, outfits. Write that look into the AI
+prompts and stock queries. Never download or reuse pins: they belong to other
+people, and Instagram cuts reach for reused content.
+
+**The owner's library.** `library/` holds footage and pictures the owner chose
+for the page. If a file there fits a shot (match words in the file or folder
+name), set that shot's `"source": "library"` and put matching words in its
+`query`. Use library files at most once every 7 days each (check old plans).
+
 ## 4. Write the plan
 Create `reels/<YYYY-MM-DD>/plan.json`:
 

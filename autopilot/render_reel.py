@@ -142,27 +142,40 @@ def stock_video(query, min_dur, dest, used):
     return pixabay_video(query, min_dur, dest, used) or pexels_video(query, min_dur, dest, used)
 
 
-def local_media(media_dir, used):
-    pool = [p for p in Path(media_dir).iterdir()
-            if p.suffix.lower() in VIDEO_EXT | IMAGE_EXT and p not in used]
+def local_media(media_dir, used, query=""):
+    """Pick a file from a folder; files whose names share words with the query win."""
+    d = Path(media_dir)
+    if not d.is_dir():
+        return None
+    pool = [p for p in d.rglob("*") if p.suffix.lower() in VIDEO_EXT | IMAGE_EXT and p not in used]
     if not pool:
         return None
-    p = random.choice(pool)
+    words = set(re.findall(r"[a-z]+", (query or "").lower()))
+    score = lambda p: len(words & set(re.findall(r"[a-z]+", p.as_posix().lower())))
+    best = max(map(score, pool))
+    p = random.choice([x for x in pool if score(x) == best])
     used.add(p)
     return p
 
 
+LIBRARY = ROOT / "library"  # the owner's own picked footage/images (see library/README.md)
+
+
 def get_media(shot, i, dur, work, media_dir, used_pexels, used_local):
     dest = work / f"src_{i:02d}"
-    order = ["ai", "stock", "local"] if shot.get("source", "auto") in ("auto", "ai") else ["stock", "ai", "local"]
+    order = {"library": ["library", "ai", "stock"], "stock": ["stock", "ai", "library"]}.get(
+        shot.get("source", "auto"), ["ai", "stock", "library"])
+    order.append("local")
     for src in order:
         try:
             if src == "ai" and shot.get("prompt"):
                 p = ai_image(shot["prompt"], dest)
             elif src == "stock" and shot.get("query"):
                 p = stock_video(shot["query"], dur, dest, used_pexels)
+            elif src == "library":
+                p = local_media(LIBRARY, used_local, shot.get("query", ""))
             elif src == "local" and media_dir:
-                p = local_media(media_dir, used_local)
+                p = local_media(media_dir, used_local, shot.get("query", ""))
             else:
                 p = None
             if p:
