@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-14",
+  "song": {"title": "Premalo", "movie": "Court: State vs A Nobody", "artist": "Vijai Bulganin", "bpm": 90,
+           "trend_part": "0:30", "search": "Premalo Court State vs A Nobody"},
+  "style": "when_she",
+  "grade": "warm",
+  "hook": "When she finally says 'nuvve naa lokam' :-",
+  "lines": [],
+  "shots": [
+    {"prompt": "Cinematic 9:16 vertical illustration, close-up of a young South Indian woman smiling softly with teary eyes, evening balcony, golden hour window light, muted warm amber palette with teal accent, film grain, shallow depth of field, emotional", "query": "indian woman smiling sunset", "beats": 6},
+    {"prompt": "Cinematic 9:16 vertical illustration, South Indian couple standing close under a small umbrella on a quiet village road, light rain, soft dusk light, muted warm palette with teal accent, film grain, shallow depth of field, emotional", "query": "couple rain umbrella", "beats": 6},
+    {"prompt": "Cinematic 9:16 vertical illustration, two hands almost touching on a tea stall counter at night, string lights bokeh, muted warm palette with rose accent, film grain, shallow depth of field, emotional", "query": "holding hands night", "beats": 6},
+    {"prompt": "Cinematic 9:16 vertical illustration, silhouette of a couple walking away along a paddy field path at sunset, calm sky, muted orange palette with teal accent, film grain, shallow depth of field, emotional", "query": "couple walking sunset field", "beats": 6}
+  ],
+  "caption": "Premalo 🎶 Prema ante migata varu kaadu, nuvvu unte chaalu anipinche feeling 🤍\nEe song vinte evaru gurtostaru? 🥹\n.\n.\n#premalo #courtmovie #vijaibulganin #telugusongs #lovebgm",
+  "post_time": "20:00",
+  "why": "Melody-first page; love song in current Instagram Telugu playlists; when_she suits soft romance and avoids repeating yesterday's cinematic_slow."
+}
