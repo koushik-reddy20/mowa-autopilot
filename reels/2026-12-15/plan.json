@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "song": {"title": "Radhe Radhe", "movie": "Aakasamlo Oka Tara", "artist": "GV Prakash Kumar", "bpm": 90,
+           "trend_part": "0:45", "search": "Radhe Radhe Aakasamlo Oka Tara"},
+  "style": "cinematic_slow",
+  "grade": "moody",
+  "hook": "Nuvvu leni roju, aakasam kuda khaaleega undi",
+  "lines": [],
+  "shots": [
+    {"prompt": "Cinematic 9:16 vertical illustration, close-up face of a young South Indian man looking up at the night sky with misty eyes, rooftop, soft blue moonlight, muted teal palette with warm amber accent, film grain, shallow depth of field, emotional", "query": "man looking night sky", "beats": 8},
+    {"prompt": "Cinematic 9:16 vertical illustration, a lone star glowing above a quiet village rooftop with a woman's silhouette, night, soft moonlight, muted indigo palette with golden accent, film grain, shallow depth of field, emotional", "query": "stars night sky village", "beats": 8},
+    {"prompt": "Cinematic 9:16 vertical illustration, two cups of chai on a rooftop ledge at night, one untouched, string lights bokeh, muted teal palette with amber accent, film grain, shallow depth of field, emotional", "query": "rooftop night chai", "beats": 8},
+    {"prompt": "Cinematic 9:16 vertical illustration, South Indian woman in a green saree smiling softly looking back over her shoulder, dusk, golden rim light, muted teal palette with warm accent, film grain, shallow depth of field, emotional", "query": "indian woman saree dusk", "beats": 8}
+  ],
+  "caption": "Radhe Radhe 🎶 Aakasamlo oka tara laaga, nuvvu naa life lo velugu 🤍\nEe song vinte evaru gurtostaru? 🥹\n.\n.\n#radheradhe #aakasamlookatara #gvprakash #telugusongs #lovebgm",
+  "post_time": "20:00",
+  "why": "Recent Telugu love melody on Instagram-trending playlists; cinematic_slow after yesterday's when_she, matches the page's best-performing look."
+}
