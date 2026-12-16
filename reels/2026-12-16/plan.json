@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-16",
+  "song": {"title": "Alaakaa Loova", "movie": "O.M: Operation Mole", "artist": "Sai Abhyankkar", "bpm": 95,
+           "trend_part": "0:50", "search": "Alaakaa Loova Sai Abhyankkar"},
+  "style": "when_she",
+  "grade": "warm",
+  "hook": "When she looks at you like you're her whole world :-",
+  "lines": [],
+  "shots": [
+    {"prompt": "Cinematic 9:16 vertical illustration, close-up face of a young South Indian woman with soft kajal eyes smiling shyly at the viewer, golden hour window light, muted warm palette with rose accent, film grain, shallow depth of field, emotional", "query": "indian woman smiling", "beats": 6},
+    {"prompt": "Cinematic 9:16 vertical illustration, young South Indian couple sharing one umbrella on a quiet street in light rain, evening, soft streetlight glow, muted teal palette with warm amber accent, film grain, shallow depth of field, emotional", "query": "couple rain umbrella", "beats": 6},
+    {"prompt": "Cinematic 9:16 vertical illustration, two hands almost touching on a terrace railing at sunset, jasmine flowers nearby, muted peach palette with golden accent, film grain, shallow depth of field, emotional", "query": "couple hands sunset", "beats": 6},
+    {"prompt": "Cinematic 9:16 vertical illustration, South Indian man in white shirt looking at a woman in a saree walking ahead, dusk, warm rim light, muted warm palette with teal accent, film grain, shallow depth of field, emotional", "query": "couple walking dusk", "beats": 6}
+  ],
+  "caption": "Alaakaa Loova 🎶 Oka chupu chaalu, mana prapancham maaripoddi 🤍\nEe song evarini gurtu chesthundi? 🥹\n.\n.\n#alaakaaloova #operationmole #saiabhyankkar #telugusongs #lovebgm",
+  "post_time": "20:00",
+  "why": "Recurring on Instagram Telugu trending playlists (Oct-Nov 2026), not used in last 14 days; soft love mood fits the page; when_she after yesterday's cinematic_slow."
+}
