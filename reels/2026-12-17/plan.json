@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-17",
+ "song": {
+  "title": "Meesaala Pilla",
+  "movie": "Mana Shankara Vara Prasad Garu",
+  "artist": "Udit Narayan, Shweta Mohan",
+  "bpm": 96,
+  "trend_part": "0:45",
+  "search": "Meesaala Pilla Mana Shankara Vara Prasad Garu"
+ },
+ "style": "cinematic_slow",
+ "grade": "warm",
+ "hook": "Aa navvu chalu... naa prapancham aagipoddi",
+ "lines": [],
+ "shots": [
+  {
+   "prompt": "Cinematic 9:16 vertical illustration, close-up of a young South Indian woman smiling shyly with a jasmine flower in her hair, village courtyard, golden hour light, muted warm amber with teal accent, film grain, shallow depth of field, emotional",
+   "query": "indian woman smile close up",
+   "beats": 8
+  },
+  {
+   "prompt": "Cinematic 9:16 vertical illustration, South Indian couple walking apart-together on a paddy field path, evening, soft sunset haze, muted orange with green accent, film grain, shallow depth of field, emotional",
+   "query": "couple walking sunset field",
+   "beats": 8
+  },
+  {
+   "prompt": "Cinematic 9:16 vertical illustration, young man glancing sideways at a woman in a saree on a temple veranda, lamp glow, warm dusk light, muted gold with maroon accent, film grain, shallow depth of field, emotional",
+   "query": "couple saree dusk lamp",
+   "beats": 8
+  },
+  {
+   "prompt": "Cinematic 9:16 vertical illustration, two hands almost touching holding tea glasses, rainy window, soft light, muted warm brown with blue accent, film grain, shallow depth of field, emotional",
+   "query": "rain window tea hands",
+   "beats": 8
+  }
+ ],
+ "caption": "Meesaala Pilla 🎶 Oka navvu chalu, manasu geliche stage ki.\nEe song vinte evaru gurtostaru? 🥹\n.\n.\n#meesaalapilla #manashankaravaraprasadgaru #bheems #telugusongs #lovebgm",
+ "post_time": "20:00",
+ "why": "Charting couple melody on Telugu reels lists (Hyderabad Mail Dec 9); not used in last 14 days; cinematic_slow alternates from when_she."
+}
